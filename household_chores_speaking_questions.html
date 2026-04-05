@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Household Chores Speaking Questions</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(180deg, #f3f8ff 0%, #eaf2ff 100%);
+      color: #1f2a44;
+      min-height: 100vh;
+      padding: 28px;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 28px;
+      box-shadow: 0 18px 48px rgba(38, 72, 120, 0.18);
+      overflow: hidden;
+      border: 4px solid #dbe8ff;
+    }
+    .header {
+      background: linear-gradient(180deg, #2f7bff 0%, #1f5fe0 100%);
+      color: white;
+      padding: 28px 34px 22px;
+    }
+    .header h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+      line-height: 1.1;
+      letter-spacing: 0.3px;
+    }
+    .header p {
+      margin: 0;
+      font-size: 18px;
+      opacity: 0.96;
+    }
+    .content {
+      padding: 30px 30px 34px;
+    }
+    .intro {
+      background: linear-gradient(180deg, #fff8d8 0%, #ffe989 100%);
+      color: #234;
+      border: 3px solid #ffd84a;
+      border-radius: 22px;
+      padding: 18px 20px;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 18px rgba(255, 216, 74, 0.22);
+    }
+    .list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 16px;
+    }
+    .item {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: #f7faff;
+      border: 3px solid #dbe8ff;
+      border-radius: 24px;
+      padding: 18px 20px;
+      box-shadow: 0 8px 18px rgba(46, 108, 255, 0.08);
+    }
+    .num {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #2f7bff 0%, #1f5fe0 100%);
+      color: white;
+      font-size: 22px;
+      font-weight: 800;
+      box-shadow: 0 8px 18px rgba(46, 108, 255, 0.22);
+    }
+    .question {
+      font-size: 24px;
+      font-weight: 800;
+      line-height: 1.35;
+      color: #1f2a44;
+    }
+    .footer {
+      padding: 0 30px 30px;
+    }
+    .note {
+      background: #eaf2ff;
+      border: 3px solid #cfe0ff;
+      border-radius: 20px;
+      padding: 16px 18px;
+      font-size: 18px;
+      color: #44506b;
+      font-weight: 700;
+    }
+    .accent {
+      color: #f0b800;
+    }
+    @media (max-width: 760px) {
+      body { padding: 16px; }
+      .header h1 { font-size: 28px; }
+      .header p { font-size: 16px; }
+      .content { padding: 20px 18px 24px; }
+      .item {
+        grid-template-columns: 52px 1fr;
+        gap: 12px;
+        padding: 14px 14px;
+      }
+      .num {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+      }
+      .question {
+        font-size: 19px;
+      }
+      .intro, .note {
+        font-size: 16px;
+      }
+    }
+    @media print {
+      body {
+        background: white;
+        padding: 0;
+      }
+      .wrap {
+        box-shadow: none;
+        border: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <h1>Household Chores <span class="accent">Speaking Questions</span></h1>
+      <p>Answer the questions in full sentences.</p>
+    </div>
+
+    <div class="content">
+      <div class="intro">Look at each question and speak about your household chores.</div>
+
+      <ol class="list">
+        <li class="item">
+          <div class="num">1</div>
+          <div class="question">What household chores do you do every day?</div>
+        </li>
+        <li class="item">
+          <div class="num">2</div>
+          <div class="question">What chores do you do at the weekend?</div>
+        </li>
+        <li class="item">
+          <div class="num">3</div>
+          <div class="question">What chore do you hate doing?</div>
+        </li>
+        <li class="item">
+          <div class="num">4</div>
+          <div class="question">What chore do you like doing?</div>
+        </li>
+        <li class="item">
+          <div class="num">5</div>
+          <div class="question">Who does the cooking in your family?</div>
+        </li>
+        <li class="item">
+          <div class="num">6</div>
+          <div class="question">How often do you tidy your room?</div>
+        </li>
+        <li class="item">
+          <div class="num">7</div>
+          <div class="question">Do you help your parents about the house?</div>
+        </li>
+        <li class="item">
+          <div class="num">8</div>
+          <div class="question">What chores did you do yesterday?</div>
+        </li>
+      </ol>
+    </div>
+
+    <div class="footer">
+      <div class="note">Tip: use phrases like <b>I usually...</b>, <b>I often...</b>, <b>I sometimes...</b>, <b>Yesterday I...</b></div>
+    </div>
+  </div>
+</body>
+</html>

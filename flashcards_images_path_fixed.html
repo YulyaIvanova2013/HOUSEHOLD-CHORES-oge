@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flashcards</title>
+<style>
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Arial, Helvetica, sans-serif;
+  background:#f3f6ff;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  padding:18px;
+}
+.card{width:min(100%,820px);text-align:center}
+img{
+  width:100%;
+  max-height:78vh;
+  object-fit:contain;
+  border-radius:20px;
+  background:#fff;
+  box-shadow:0 10px 26px rgba(31,95,224,.16);
+}
+.buttons{margin-top:15px;display:flex;justify-content:space-between;gap:12px}
+button{
+  flex:1;
+  padding:14px 20px;
+  border:none;
+  border-radius:12px;
+  font-size:16px;
+  font-weight:700;
+  background:#2f7bff;
+  color:#fff;
+  cursor:pointer;
+}
+button:disabled{opacity:.45;cursor:default}
+.counter{margin-top:10px;font-size:14px;font-weight:700;color:#44506b}
+.error{margin-top:12px;color:#b91c1c;font-weight:700;display:none}
+</style>
+</head>
+<body>
+<div class="card">
+  <img id="cardImg" src="" alt="Flashcard">
+  <div class="buttons">
+    <button id="prev">Back</button>
+    <button id="next">Next</button>
+  </div>
+  <div class="counter" id="counter"></div>
+  <div class="error" id="error"></div>
+</div>
+<script>
+const images = [
+  'images/bed.png',
+  'images/clear.png',
+  'images/DOG.jpg',
+  'images/DUST.jpg',
+  'images/empty.png',
+  'images/FEED.jpg',
+  'images/hang.png',
+  'images/IRON.jpg',
+  'images/laundry.png',
+  'images/lay.png',
+  'images/load.png',
+  'images/MOP.jpg',
+  'images/rubbish.png',
+  'images/SHOP.jpg',
+  'images/sweep.png',
+  'images/tidy.png',
+  'images/vacuum.png',
+  'images/wash up.png',
+  'images/WATER.jpg',
+  'images/window.png'
+];
+let index = 0;
+const img = document.getElementById('cardImg');
+const prev = document.getElementById('prev');
+const next = document.getElementById('next');
+const counter = document.getElementById('counter');
+const error = document.getElementById('error');
+function update(){
+  img.src = encodeURI(images[index]);
+  img.alt = images[index].split('/').pop();
+  prev.disabled = index === 0;
+  next.disabled = index === images.length - 1;
+  counter.textContent = `${index + 1} / ${images.length}`;
+  error.style.display = 'none';
+}
+img.onerror = function(){
+  error.style.display = 'block';
+  error.textContent = 'Image not found: ' + images[index];
+};
+prev.addEventListener('click', () => {
+  if(index > 0){ index--; update(); }
+});
+next.addEventListener('click', () => {
+  if(index < images.length - 1){ index++; update(); }
+});
+update();
+</script>
+</body>
+</html>
